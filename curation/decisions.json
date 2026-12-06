@@ -45,6 +45,177 @@
       "decided_at": "2026-11-21",
       "merged_at": "2026-11-22T04:07:49Z",
       "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/19"
+    },
+    {
+      "paper_id": "openreview:RzYXb5YWBs",
+      "title": "LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation",
+      "source_url": "https://openreview.net/pdf?id=RzYXb5YWBs",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:12Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/22"
+    },
+    {
+      "paper_id": "2026.findings-acl.796",
+      "title": "LoopCoder: Scaling Code Intelligence via Looped Language Models",
+      "source_url": "https://aclanthology.org/2026.findings-acl.796/",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:12Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/22"
+    },
+    {
+      "paper_id": "2026.findings-acl.1871",
+      "title": "MTP-RL: Acceleration of Reinforcement Learning Rollouts with Policy-Aligned Multi-Token Prediction",
+      "source_url": "https://aclanthology.org/2026.findings-acl.1871/",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:12Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/22"
+    },
+    {
+      "paper_id": "https://proceedings.nips.cc/paper_files/paper/2025/hash/33c00862bfa29ac72ecf630a41e19352-Abstract-Conference.html",
+      "title": "AREAL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning",
+      "source_url": "https://proceedings.nips.cc/paper_files/paper/2025/hash/33c00862bfa29ac72ecf630a41e19352-Abstract-Conference.html",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:12Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/22"
+    },
+    {
+      "paper_id": "doi:10.1145/3689031.3696075",
+      "title": "HybridFlow: A Flexible and Efficient RLHF Framework",
+      "source_url": "https://doi.org/10.1145/3689031.3696075",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:12Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/22"
+    },
+    {
+      "paper_id": "2026.findings-acl.467",
+      "title": "MMR-GRPO: Accelerating GRPO-Style Training through Diversity-Aware Reward Reweighting",
+      "source_url": "https://aclanthology.org/2026.findings-acl.467/",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:12Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/22"
+    },
+    {
+      "paper_id": "2026.emnlp-main.1613",
+      "title": "SPIRE: Unifying Partial Rollouts, Replay, and Asynchrony in LLM Reinforcement Learning via Segment-wise Prefix Importance Sampling",
+      "source_url": "https://aclanthology.org/2026.emnlp-main.1613/",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:12Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/22"
+    },
+    {
+      "paper_id": "arxiv:2507.18071",
+      "title": "Group Sequence Policy Optimization",
+      "source_url": "https://arxiv.org/abs/2507.18071",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:12Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/22"
+    },
+    {
+      "paper_id": "arxiv:2402.03300",
+      "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+      "source_url": "https://arxiv.org/abs/2402.03300",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:12Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/22"
+    },
+    {
+      "paper_id": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e099c1c9699814af0be873a175361713-Abstract.html",
+      "title": "SimPO: Simple Preference Optimization with a Reference-Free Reward",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e099c1c9699814af0be873a175361713-Abstract.html",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:12Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/22"
+    },
+    {
+      "paper_id": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html",
+      "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:12Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/22"
+    },
+    {
+      "paper_id": "https://proceedings.mlr.press/v306/zhao26be.html",
+      "title": "Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models",
+      "source_url": "https://proceedings.mlr.press/v306/zhao26be.html",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:12Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/22"
+    },
+    {
+      "paper_id": "2026.findings-acl.1276",
+      "title": "Fast and Effective On-Policy Distillation from Reasoning Prefixes",
+      "source_url": "https://aclanthology.org/2026.findings-acl.1276/",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:12Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/22"
+    },
+    {
+      "paper_id": "2026.emnlp-main.1424",
+      "title": "On-Policy Distillation with Curriculum Turn-level Guidance for Multi-turn Agents",
+      "source_url": "https://aclanthology.org/2026.emnlp-main.1424/",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:12Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/22"
+    },
+    {
+      "paper_id": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/5be69a584901a26c521c2b51e40a4c20-Abstract-Conference.html",
+      "title": "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/5be69a584901a26c521c2b51e40a4c20-Abstract-Conference.html",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:12Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/22"
+    },
+    {
+      "paper_id": "2026.emnlp-main.1212",
+      "title": "Reservoir of Importance: Learning Semi-Structured Sparsity with Differentiable Subset Sampling",
+      "source_url": "https://aclanthology.org/2026.emnlp-main.1212/",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:25Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/23"
+    },
+    {
+      "paper_id": "2026.emnlp-main.142",
+      "title": "Scaling Laws for Mixed Quantization",
+      "source_url": "https://aclanthology.org/2026.emnlp-main.142/",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:25Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/23"
+    },
+    {
+      "paper_id": "2026.findings-emnlp.28",
+      "title": "End-to-End On-Device Quantization-Aware Training for LLMs at Inference Cost",
+      "source_url": "https://aclanthology.org/2026.findings-emnlp.28/",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:25Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/23"
+    },
+    {
+      "paper_id": "2026.emnlp-main.141",
+      "title": "Micro Language Models Enable Instant Responses",
+      "source_url": "https://aclanthology.org/2026.emnlp-main.141/",
+      "decision": "included",
+      "decided_at": "2026-12-05",
+      "merged_at": "2026-12-06T01:11:25Z",
+      "upstream_pr": "https://github.com/tiingweii-shii/Awesome-Resource-Efficient-LLM-Papers/pull/23"
     }
   ]
 }
